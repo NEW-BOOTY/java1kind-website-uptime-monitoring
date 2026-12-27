@@ -1,0 +1,16 @@
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+{% extends "base.html" %}
+{% block content %}
+<h1>Monitored Sites</h1>
+<div class="card"><form method="POST" class="form-row">
+  <div class="field"><label>Name</label><input name="name" required></div>
+  <div class="field"><label>URL</label><input name="url" required placeholder="https://"></div>
+  <div class="field"><label>Interval (min)</label><input name="interval" type="number" value="5"></div>
+  <div class="field" style="align-self:flex-end"><button class="btn" type="submit">Add Site</button></div>
+</form></div>
+<div class="card"><table><tr><th>Name</th><th>URL</th><th>Active</th><th>Action</th></tr>
+{% for s in sites %}<tr><td>{{ s.name }}</td><td>{{ s.url }}</td><td>{{ 'Yes' if s.is_active else 'No' }}</td>
+<td><form method="POST" action="{{ url_for('run_check', sid=s.id) }}" style="display:inline"><button class="btn btn-sm" type="submit">Check Now</button></form></td></tr>{% endfor %}
+</table></div>
+{% endblock %}
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->

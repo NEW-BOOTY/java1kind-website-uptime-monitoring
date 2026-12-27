@@ -1,0 +1,136 @@
+{
+  "remote": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING",
+  "files": [
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/CHANGELOG.md",
+      "listed_size": 301,
+      "written_size": 301
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/INSTALL.md",
+      "listed_size": 345,
+      "written_size": 345
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/LICENSE.md",
+      "listed_size": 302,
+      "written_size": 302
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/PRODUCT-ID",
+      "listed_size": 15,
+      "written_size": 15
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/QUICKSTART.md",
+      "listed_size": 239,
+      "written_size": 239
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/README.md",
+      "listed_size": 261,
+      "written_size": 261
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/SECURITY.md",
+      "listed_size": 293,
+      "written_size": 293
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/START-HERE.md",
+      "listed_size": 336,
+      "written_size": 336
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/SUPPORT.md",
+      "listed_size": 264,
+      "written_size": 264
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/VERSION",
+      "listed_size": 6,
+      "written_size": 6
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/install.sh",
+      "listed_size": 685,
+      "written_size": 685
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/migrations/001_initial.sql",
+      "listed_size": 1311,
+      "written_size": 1311
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/requirements.txt",
+      "listed_size": 231,
+      "written_size": 231
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/src/app.py",
+      "listed_size": 7482,
+      "written_size": 7482
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/src/templates/base.html",
+      "listed_size": 3636,
+      "written_size": 3636
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/src/templates/dashboard.html",
+      "listed_size": 1195,
+      "written_size": 1195
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/src/templates/incidents.html",
+      "listed_size": 743,
+      "written_size": 743
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/src/templates/login.html",
+      "listed_size": 630,
+      "written_size": 630
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/src/templates/setup.html",
+      "listed_size": 860,
+      "written_size": 860
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/src/templates/sites.html",
+      "listed_size": 1053,
+      "written_size": 1053
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/start.sh",
+      "listed_size": 657,
+      "written_size": 657
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/status.sh",
+      "listed_size": 493,
+      "written_size": 493
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/stop.sh",
+      "listed_size": 474,
+      "written_size": 474
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/tests/conftest.py",
+      "listed_size": 589,
+      "written_size": 589
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/tests/test_ms02_app.py",
+      "listed_size": 4573,
+      "written_size": 4573
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS02-WEBSITE-UPTIME-MONITORING/uninstall.sh",
+      "listed_size": 376,
+      "written_size": 376
+    }
+  ],
+  "skipped": []
+}

@@ -1,0 +1,11 @@
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+{% extends "base.html" %}
+{% block content %}
+<h1>Incidents</h1>
+<div class="card"><table><tr><th>Site ID</th><th>Description</th><th>Started</th><th>Status</th><th>Action</th></tr>
+{% for i in incidents %}<tr><td>{{ i.site_id }}</td><td>{{ i.description }}</td><td>{{ i.started_at.strftime('%Y-%m-%d %H:%M') }}</td>
+<td>{{ 'Resolved' if i.is_resolved else 'Open' }}</td>
+<td>{% if not i.is_resolved %}<form method="POST" action="{{ url_for('resolve_incident', iid=i.id) }}" style="display:inline"><button class="btn btn-sm" type="submit">Resolve</button></form>{% endif %}</td></tr>{% endfor %}
+</table></div>
+{% endblock %}
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->

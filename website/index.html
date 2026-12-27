@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!-- Copyright © 2026 Devin B. Royal. All Rights Reserved. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website Uptime Monitoring Platform — JAVA1KIND™</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#d9d9d9;background:#050505;line-height:1.65}
+a{color:#e3c565}.wrap{max-width:1100px;margin:0 auto;padding:0 1.25rem}
+.top{display:flex;align-items:center;gap:1rem;padding:1rem 0;border-bottom:1px solid #262626}
+.brand{width:140px;border-radius:8px;border:1px solid #c9a227}
+.eyebrow{color:#9a9a9a;font-size:.8rem;letter-spacing:.08em}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#c9a227;box-shadow:0 0 10px #c9a227;margin-right:.5rem}
+.dot.red{background:#c0392b;box-shadow:0 0 10px #c0392b}
+.hero{padding:2.5rem 0 1rem;text-align:left}
+h1{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.08;margin:.5rem 0;color:#f2f2f2}
+.tag{color:#bdbdbd;font-size:1.05rem;max-width:720px}
+.heroimg{width:100%;border-radius:14px;border:1px solid #333;margin:1.5rem 0 .5rem;display:block}
+.btn{display:inline-block;background:#c9a227;color:#111;font-weight:700;padding:.75rem 1.3rem;border-radius:6px;text-decoration:none;margin:.6rem .6rem 0 0;font-family:system-ui,sans-serif}
+.btn.ghost{background:transparent;color:#e3c565;border:1px solid #c9a227}
+.pulse{display:block;width:100%;height:44px;margin:1.5rem 0}
+h2{font-family:system-ui,sans-serif;color:#e3c565;font-size:1.5rem;margin:0 0 1rem}
+.panel{background:#0e0e0e;border:1px solid #262626;border-radius:12px;padding:1.5rem;margin:1.25rem 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+.tile{background:#111;border:1px solid #2b2b2b;border-radius:10px;padding:1.1rem}
+.tile .lbl{color:#8f8f8f;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:.5rem}
+.note{color:#cfcfcf}.note .dot{vertical-align:middle}
+code{background:#1c1c1c;padding:.1rem .35rem;border-radius:4px;color:#e3c565}
+pre{background:#080808;border:1px solid #262626;padding:1rem;border-radius:8px;overflow:auto}
+.band{background:linear-gradient(90deg,#141005,#0a0a0a 55%,#160707);border-top:2px solid #c9a227;border-bottom:2px solid #c9a227;padding:2rem 0;margin:2.5rem 0}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin:1.2rem 0}
+.tier{background:#0e0e0e;border:1px solid #333;border-radius:10px;padding:1.2rem;text-align:center}
+.tier b{display:block;font-size:2rem;color:#e3c565;font-family:system-ui,sans-serif}
+.tier span{color:#9a9a9a;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+footer{border-top:1px solid #262626;padding:1.5rem 0;color:#9a9a9a;margin-top:2rem}
+</style></head><body>
+<div class="wrap">
+<header>
+<div class="top"><img class="brand" src="assets/brand.webp" alt="JAVA1KIND"><p class="eyebrow"><span class="dot"></span>JAVA1KIND™ White-Label Micro-SaaS · J1K-MS-WUM-002 · Version 1.0.0</p></div>
+<div class="hero">
+<h1>Website Uptime Monitoring Platform</h1>
+<p class="tag">Self-hosted uptime checks for your websites — real HTTP probes, recorded results, and incident tracking.</p>
+<a class="btn" href="mailto:Java1kind@programmer.net?subject=Website%20Uptime%20Monitoring%20Platform">Contact to license</a>
+<a class="btn ghost" href="#pricing">Pricing</a>
+<img class="heroimg" src="assets/hero.webp" alt="Silver wireframe globe with a golden pulse line and signal rings">
+</div>
+<svg class="pulse" viewBox="0 0 1000 44" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,22 320,22 350,6 380,38 410,22 640,22 670,4 700,40 730,22 1000,22" fill="none" stroke="#c9a227" stroke-width="2.5"/></svg>
+</header>
+<main>
+<section class="panel"><h2><span class="dot"></span>What it does</h2>
+<div class="tiles">
+<div class="tile"><span class="lbl">Access</span>First-run admin setup and login-protected dashboard</div>
+<div class="tile"><span class="lbl">Targets</span>Register monitored sites with name, URL, and check interval</div>
+<div class="tile"><span class="lbl">Probe</span>Check Now runs a real HTTP/HTTPS request and records status code, response time, and any error</div>
+<div class="tile"><span class="lbl">Incidents</span>Failed checks open an incident you can review and mark resolved</div>
+<div class="tile"><span class="lbl">Uptime</span>Dashboard uptime percentage calculated from your recorded checks, plus open-incident count</div>
+<div class="tile"><span class="lbl">Branding</span>White-label branding via the BRAND_NAME environment variable</div>
+</div>
+<p class="note"><span class="dot red"></span>Checks run when you press Check Now in this release; there is no background scheduler or outbound alert delivery, so uptime figures reflect the checks you have run.</p></section>
+
+<section class="panel"><h2>How it runs</h2>
+<p>Self-hosted Python (3.9+) and Flask with a local SQLite database. No Docker required. Data stays on the machine you run it on, under <code>~/.java1kind/J1K-MS-WUM-002/</code> by default (override with <code>DATA_DIR</code>).</p>
+<pre>./install.sh
+./start.sh
+# Open http://localhost:5102 and complete the first-run setup</pre>
+<p>Configuration via environment variables: <code>SECRET_KEY</code>, <code>BRAND_NAME</code>, <code>DATABASE_URL</code>, <code>DATA_DIR</code>, <code>PORT</code> (default 5102).</p></section>
+</main>
+</div>
+<section class="band" id="pricing"><div class="wrap">
+<h2>Pricing</h2>
+<p>Website Uptime Monitoring Platform is included in the <strong>White-Label Micro-SaaS Collection</strong>:</p>
+<div class="tiers">
+<div class="tier"><span>Intro</span><b>$32</b></div>
+<div class="tier"><span>Pro</span><b>$64</b></div>
+<div class="tier"><span>Commercial</span><b>$129</b></div>
+</div>
+<p>For standalone white-label licensing of this application, contact <a href="mailto:Java1kind@programmer.net">Java1kind@programmer.net</a>.</p>
+</div></section>
+<div class="wrap">
+<section class="panel"><h2>Contact</h2>
+<p>Licensing and support: <a href="mailto:Java1kind@programmer.net">Java1kind@programmer.net</a></p>
+<p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p></section>
+<footer>Copyright © 2026 Devin B. Royal. All Rights Reserved. · JAVA1KIND™</footer>
+</div>
+</body></html>
+<!-- Copyright © 2026 Devin B. Royal. All Rights Reserved. -->

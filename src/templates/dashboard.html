@@ -1,0 +1,17 @@
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+{% extends "base.html" %}
+{% block content %}
+<h1>Dashboard</h1>
+<div class="stat-grid">
+  <div class="stat"><div class="num">{{ stats.total_sites }}</div><div class="label">Total Sites</div></div>
+  <div class="stat"><div class="num">{{ stats.active }}</div><div class="label">Active</div></div>
+  <div class="stat"><div class="num">{{ stats.open_incidents }}</div><div class="label">Open Incidents</div></div>
+  <div class="stat"><div class="num">{{ stats.total_checks }}</div><div class="label">Total Checks</div></div>
+  <div class="stat"><div class="num">{{ stats.uptime_pct }}%</div><div class="label">Uptime</div></div>
+</div>
+<div class="card"><h2 style="font-size:1rem;margin-bottom:.75rem;">Recent Checks</h2>
+<table><tr><th>Site ID</th><th>Status</th><th>Code</th><th>Time (ms)</th><th>Checked</th></tr>
+{% for c in recent %}<tr><td>{{ c.site_id }}</td><td>{{ 'UP' if c.is_up else 'DOWN' }}</td><td>{{ c.status_code }}</td><td>{{ c.response_time_ms or '—' }}</td><td>{{ c.checked_at.strftime('%Y-%m-%d %H:%M') }}</td></tr>{% endfor %}
+</table></div>
+{% endblock %}
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
